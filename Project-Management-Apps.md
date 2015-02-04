@@ -3,6 +3,8 @@
 
 - ### [zoho](https://www.zoho.com/)
 
+- ### [intuit](http://www.intuit.com/)
+
 ## Progress Tracking Apps
 - ### [dapulse](http://www.dapulse.com)
 
