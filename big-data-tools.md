@@ -1,8 +1,12 @@
-## Informations
+## Information
 
 ### - [Journalism in the age of Data](http://datajournalism.stanford.edu/)
 
 ### - [TED - The Beuaty of Data Visualization](http://www.ted.com/talks/david_mccandless_the_beauty_of_data_visualization)
+
+## Companies
+
+### - [Boost Labs](http://www.boostlabs.com/)
 
 ## JavaScript Libraries
 
@@ -12,6 +16,17 @@
 
 ### - [Google Charts](https://developers.google.com/chart/interactive/docs/)
 
-## Data Visualization Tools
+## New Data Visualization Tools
+
+### - [IBM Many Eyes](http://www-969.ibm.com/software/analytics/manyeyes/#/)
 
 ### - [Tableau](http://www.tableau.com/products/online#online-reg-form)
+
+### - [Kicktag Cosmos](http://www.kicktag-cosmos.com/Cosmos.aspx)
+
+### - [Lumify](http://lumify.io/)
+
+
+## Existing Data Visualization Tools
+
+### - [http://www.google.com/publicdata/directory?hl=en_US&dl=en_US)
