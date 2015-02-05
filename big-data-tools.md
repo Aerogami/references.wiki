@@ -29,4 +29,6 @@
 
 ## Existing Data Visualization Tools
 
-### - [http://www.google.com/publicdata/directory?hl=en_US&dl=en_US)
+### - [Google Public Data](http://www.google.com/publicdata/directory?hl=en_US&dl=en_US)
+
+### - [Google Trends Explore](http://www.google.com/trends/explore)
