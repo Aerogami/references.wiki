@@ -28,14 +28,19 @@
   - [List of Software converters](http://convert-dwg-to-svg.software.informer.com/)  
 
 
-## CAD files conversion
+## CAD converters
 
   - [Teigha](https://www.opendesign.com/content/teigha-online-converter)
 
-  - [Zamzar](https://developers.zamzar.com/)
+  - [Benzsoft Easy CAD to SVG Converter](http://www.benzsoft.com/cad2svg.html)
+
+  - [Total CAD Converter](http://www.coolutils.com/TotalCADConverter)
 
   - [QCad](http://www.qcad.org/en/)
 
+  - [gCAD3D](http://www.gcad3d.org/)
+
+  - [Zamzar](https://developers.zamzar.com/)
 
 ## JavaScript 3D Library
 
