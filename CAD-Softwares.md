@@ -31,6 +31,7 @@
 
 ### ShareCAD
   - [ShareCAD](https://www.sharecad.org/)
+  - [ShareCAD](http://cadsofttools.com/products/developer_tools/)
 
 
 ## API for online file conversion
