@@ -39,6 +39,12 @@
   - [Zamzar](https://developers.zamzar.com/)
 
 
+## C++ plugin for file conversion
+
+### QCad
+  - [QCad](http://www.qcad.org/en/)
+
+
 ## JavaScript 3D Library
 
 ### Three.js
